@@ -1,191 +1,289 @@
-# 📊 FMCG Sales Performance Dashboard
-
-```{=html}
 <p align="center">
-```
-`<img src="4_Images/FMCG_Sales_Performance_Dashboard-1.png" alt="FMCG Sales Performance Dashboard" width="700">`{=html}
-```{=html}
+  <img src="4_Images/FMCG_Sales_Performance_Cover.png"
+       alt="FMCG Sales Performance Dashboard"
+       width="100%">
 </p>
-```
-## 📌 Project Overview
 
-The **FMCG Sales Performance Dashboard** is an interactive Power BI
-project developed as part of the **Syntecxhub Data Analysis
-Internship**.
+<h1 align="center">📊 FMCG Sales Performance Dashboard</h1>
 
-The project analyzes FMCG sales data from **2023--2025** to understand
-sales trends, revenue, profitability, product performance, regional
-performance, customer types, and sales channels.
+<p align="center">
+  <strong>Executive Sales Overview | 2023–2025</strong>
+</p>
 
-The dashboard is designed to convert transactional sales data into clear
-and actionable business insights.
+<p align="center">
+  An interactive Power BI dashboard for analyzing FMCG sales, revenue, profitability,
+  products, regions, customer types, and sales channels.
+</p>
 
-------------------------------------------------------------------------
+---
 
-## 🎯 Business Objectives
+## 📌 **Project Overview**
 
--   Analyze monthly, quarterly, and yearly sales performance.
--   Track revenue and profit.
--   Identify top-selling and high-profit products.
--   Compare sales and profitability across regions.
--   Compare performance across product categories.
--   Analyze sales-channel performance.
--   Monitor important sales and profitability KPIs.
--   Build an interactive business dashboard using Power BI.
+This project focuses on analyzing **FMCG sales and profitability data from 2023–2025** using **Microsoft Power BI**.
 
-------------------------------------------------------------------------
+The objective is to transform transactional sales data into an interactive business dashboard that helps understand:
 
-## 📂 Dataset
+- **Sales and revenue trends**
+- **Profitability and profit margins**
+- **Product category performance**
+- **Regional sales performance**
+- **Customer type contribution**
+- **Sales channel performance**
+- **Top-selling and high-profit products**
+- **Year, quarter, and month-wise performance**
 
-**Dataset:** FMCG Sales & Profit Dataset (2023--2025)
+The dashboard was developed as part of the **Syntecxhub Data Analysis Internship – Project 1: Sales Performance Dashboard**.
 
-**Source:** Kaggle
+---
 
-**Kaggle Source:**
-https://www.kaggle.com/code/jek1wantaufik/fmcg-sales-profit-dataset-2023-2025/input
+## 📊 **Dataset Summary**
 
-The dataset contains transactional FMCG sales information covering
-products, customers, regions, sales channels, discounts, costs, revenue,
-and profit.
+- **Data Source:** Kaggle
+- **Dataset:** FMCG Sales & Marketing Profitability Dataset
+- **Analysis Period:** 2023–2025
+- **Data Type:** Transaction-level FMCG sales data
+- **Main Analysis Areas:** Sales, Revenue, Profit, Products, Regions, Customers, and Sales Channels
 
-### Main Fields
+### **Key Dataset Fields**
 
--   Order ID
--   Order Date
--   Year
--   Quarter
--   Month
--   Region
--   Country
--   City
--   Sales Person
--   Customer Type
--   Sales Channel
--   Promotion Type
--   Product Category
--   Brand
--   Product Name
--   SKU
--   Units Sold
--   Unit Price
--   Discount %
--   Gross Sales
--   Marketing Spend
--   COGS
--   Logistics Cost
--   Net Revenue
--   Profit
--   Profit Margin %
+The dataset contains business fields such as:
 
-------------------------------------------------------------------------
+- **Order ID**
+- **Order Date**
+- **Year / Quarter / Month**
+- **Region / Country / City**
+- **Sales Person**
+- **Customer Type**
+- **Sales Channel**
+- **Promotion Type**
+- **Product Category**
+- **Brand**
+- **Product Name**
+- **Units Sold**
+- **Unit Price**
+- **Discount**
+- **Gross Sales**
+- **Marketing Spend**
+- **COGS**
+- **Logistics Cost**
+- **Net Revenue**
+- **Profit**
+- **Profit Margin**
 
-## 🧹 Data Preparation
+---
 
-The dataset was imported into Power BI and prepared using **Power
-Query**.
+## 🛠️ **Tools & Technologies Used**
 
-The preparation process included:
+- **Microsoft Power BI** – Dashboard development, data modeling, DAX measures, and visualization
+- **Power Query** – Data import, cleaning, transformation, and preparation
+- **DAX** – KPI calculations and business metrics
+- **Kaggle** – Dataset source
 
--   Reviewing missing values.
--   Checking duplicate records.
--   Validating column data types.
--   Preparing date fields for time-based analysis.
--   Reviewing sales, cost, revenue, and profit fields.
--   Creating the required calculated measures and KPIs in Power BI.
+> **Note:** Python and SQL were **not used** in this project. The complete analysis was performed using **Power BI and Power Query**.
 
-------------------------------------------------------------------------
+---
 
-## 📊 Dashboard Pages
+## 🔄 **Project Workflow**
 
-### Page 1 -- Executive Sales Overview
+### **1. Data Collection**
 
-Provides a high-level view of overall business performance.
+The FMCG sales dataset was sourced from **Kaggle** and imported into Power BI.
 
-**KPIs:** - Total Revenue - Total Profit - Total Orders - Total Units
-Sold - Profit Margin % - Sales Growth %
+The dataset contains transaction-level information covering sales, products, customers, regions, channels, costs, revenue, and profitability.
 
-**Visuals:** - Monthly Sales Trend - Sales by Customer Type - Sales by
-Sales Channel - Sales by Region - Sales by Product Category - Top 10
-Selling Products
+---
 
-**Slicers:** - Year - Quarter - Month
+### **2. Data Cleaning & Transformation**
 
-### Page 2 -- Detailed Sales & Profitability Analysis
+The data was prepared using **Power Query** before dashboard development.
 
-Provides a deeper analysis of profitability and operational performance.
+Main preparation activities included:
 
-**KPIs:** - Average Order Value - Average Profit per Order - Average
-Discount % - Average Profit Margin - Revenue per Unit - Profit per Unit
+- Checked data types
+- Reviewed missing values
+- Checked duplicate records
+- Standardized fields
+- Prepared date-related fields
+- Verified numerical columns
+- Prepared data for KPI and visual analysis
 
-**Visuals:** - Profit by Product Category - Sales by Product Category -
-Revenue by Sales Channel - Profit by Region - Regional Performance - Top
-10 Products by Profit
+---
 
-**Slicers:** - Year - Region - Product Category - Customer Segment
+### **3. Data Modeling & DAX**
 
-------------------------------------------------------------------------
+Power BI was used to create the analytical model and required measures.
 
-## 🔍 Key Analysis Areas
+Key measures include:
 
-### Sales Trend Analysis
+- **Total Revenue**
+- **Total Profit**
+- **Total Orders**
+- **Total Units Sold**
+- **Profit Margin %**
+- **Sales Growth %**
+- **Average Order Value**
+- **Average Profit per Order**
+- **Average Discount %**
+- **Average Profit Margin**
+- **Revenue per Unit**
+- **Profit per Unit**
 
-Monthly, quarterly, and yearly sales performance is analyzed to
-understand business growth and fluctuations.
+---
 
-### Product Analysis
+## 🎯 **Business Objectives**
 
-Product categories and individual products are compared based on sales
-and profitability.
+The dashboard was designed to answer important business questions:
 
-### Regional Analysis
+1. **How are sales changing over time?**
+2. **Which product categories generate the highest sales and profit?**
+3. **Which regions contribute the most revenue and profit?**
+4. **Which sales channels perform best?**
+5. **Which customer types contribute more to sales?**
+6. **Which products are the top sellers?**
+7. **Which products generate the highest profit?**
+8. **How do revenue, profit, and margins vary across the business?**
 
-Sales and profit are compared across different geographical regions.
+---
 
-### Sales Channel Analysis
+## 📈 **Key KPIs**
 
-Revenue contribution is compared across available sales channels.
+The dashboard highlights the following important business KPIs:
 
-### Profitability Analysis
+| **KPI** | **Purpose** |
+|---|---|
+| 💰 **Total Revenue** | Measures overall revenue generated |
+| 💵 **Total Profit** | Measures overall profit generated |
+| 🛒 **Total Orders** | Measures total number of orders |
+| 📦 **Total Units Sold** | Measures total units sold |
+| 📊 **Profit Margin %** | Measures profitability relative to revenue |
+| 📈 **Sales Growth %** | Measures sales growth over time |
+| 🧾 **Average Order Value** | Measures average revenue per order |
+| 💹 **Average Profit per Order** | Measures average profit generated per order |
+| 🏷️ **Average Discount %** | Measures average discount offered |
+| 💰 **Revenue per Unit** | Measures average revenue generated per unit |
+| 💵 **Profit per Unit** | Measures average profit generated per unit |
 
-Profit, profit margin, discount, revenue per unit, and profit per order
-are used to understand business profitability.
+---
 
-------------------------------------------------------------------------
+## 🖥️ **Dashboard Screenshots**
 
-## 💡 Business Insights
+### **1. Executive Sales Overview**
 
-The dashboard helps business users:
+The first dashboard page provides a high-level view of overall sales performance.
 
--   Identify high-performing products and categories.
--   Understand which regions contribute strongly to sales and profit.
--   Compare different sales channels.
--   Monitor sales growth over time.
--   Evaluate profitability beyond revenue.
--   Analyze the impact of discounts and costs on profit.
--   Make data-driven sales and business decisions.
+It includes:
 
-------------------------------------------------------------------------
+- **Total Revenue**
+- **Total Profit**
+- **Total Orders**
+- **Total Units Sold**
+- **Profit Margin %**
+- **Sales Growth %**
+- **Monthly Sales Trend**
+- **Sales by Customer Type**
+- **Sales by Sales Channel**
+- **Sales by Region**
+- **Sales by Product Category**
+- **Top 10 Selling Products**
 
-## 🛠️ Tools & Technologies
+<p align="center">
+  <img src="4_Images/FMCG_Sales_Performance_Dashboard-2.png"
+       alt="FMCG Sales Performance Dashboard - Executive Sales Overview"
+       width="100%">
+</p>
 
--   **Microsoft Power BI**
--   **Power Query**
--   **DAX**
--   **CSV Dataset**
--   **GitHub**
--   **Kaggle**
+---
 
-> This project was developed using Power BI only for analysis and
-> dashboard development. Python and SQL were not used in this project.
+### **2. Detailed Sales & Profitability Analysis**
 
-------------------------------------------------------------------------
+The second dashboard page focuses on detailed sales and profitability analysis.
 
-## 📁 Project Structure
+It includes:
 
-``` text
+- **Average Order Value**
+- **Average Profit per Order**
+- **Average Discount %**
+- **Average Profit Margin**
+- **Revenue per Unit**
+- **Profit per Unit**
+- **Profit by Product Category**
+- **Sales by Product Category**
+- **Revenue by Sales Channel**
+- **Profit by Region**
+- **Regional Performance**
+- **Top 10 Products by Profit**
+
+Interactive filters allow users to analyze the dashboard by:
+
+- **Year**
+- **Region**
+- **Product Category**
+- **Customer Segment**
+
+<p align="center">
+  <img src="4_Images/FMCG_Sales_Performance_Dashboard-1.png"
+       alt="FMCG Sales Performance Dashboard - Detailed Sales and Profitability Analysis"
+       width="100%">
+</p>
+
+---
+
+## 🔍 **Dashboard Pages Explanation**
+
+### **📌 Executive Sales Overview**
+
+This page provides a quick understanding of the company's overall sales performance.
+
+Users can monitor:
+
+- Revenue and profit
+- Sales growth
+- Monthly trends
+- Customer type contribution
+- Sales channel contribution
+- Regional performance
+- Product category performance
+- Top-selling products
+
+---
+
+### **📌 Detailed Sales & Profitability Analysis**
+
+This page provides deeper profitability analysis.
+
+It helps identify:
+
+- **Most profitable product categories**
+- **Highest-profit products**
+- **Best-performing regions**
+- **Revenue contribution by sales channel**
+- **Regional sales and profit comparison**
+- **Unit-level revenue and profitability**
+
+---
+
+## 💡 **Key Insights**
+
+Based on the dashboard analysis:
+
+1. **Personal Care** is one of the strongest product categories in terms of sales and profitability.
+
+2. **Europe** shows strong regional performance and contributes significantly to overall sales and profit.
+
+3. **Wholesale** is the leading sales channel by revenue contribution.
+
+4. **B2C customers** contribute a larger share of sales compared with B2B customers.
+
+5. The **Top 10 products by profit** highlight specific products that make a strong contribution to overall profitability.
+
+6. The dashboard shows that **high sales volume does not always mean the highest profitability**, making profit-based analysis important for business decisions.
+
+---
+
+## 📁 **Project Folder Structure**
+
+```text
 Syntecxhub_FMCG_Sales_Performance_Dashboard/
-│
-├── README.md
 │
 ├── 1_Data/
 │   └── fmcg_sales_marketing_profitability_2023_2025.csv
@@ -197,39 +295,102 @@ Syntecxhub_FMCG_Sales_Performance_Dashboard/
 ├── 3_Documentation/
 │   └── Project_Documentation.pdf
 │
-└── 4_Images/
-    ├── FMCG_Sales_Performance_Dashboard-1.png
-    └── FMCG_Sales_Performance_Dashboard-2.png
+├── 4_Images/
+│   ├── FMCG_Sales_Performance_Cover.png
+│   ├── FMCG_Sales_Performance_Dashboard-1.png
+│   └── FMCG_Sales_Performance_Dashboard-2.png
+│
+└── README.md
 ```
 
-------------------------------------------------------------------------
+---
 
-## 🎓 Internship Information
+## ▶️ **How to Use the Project**
 
-**Organization:** Syntecxhub\
-**Internship:** Data Analysis Internship\
-**Project:** Sales Performance Dashboard\
-**Project Number:** Project 1
+1. **Clone or download** this repository.
 
-This project follows the internship requirement to analyze a sales
-dataset and create an interactive dashboard using Power BI.
+2. Open the Power BI project from:
 
-------------------------------------------------------------------------
+```text
+2_PowerBI/FMCG_Sales_Performance_Dashboard.pbix
+```
 
-## 📌 Conclusion
+3. If required, update the dataset path in Power BI.
 
-The FMCG Sales Performance Dashboard provides an interactive view of
-sales and profitability across time, products, regions, customer types,
-and sales channels.
+4. Refresh the dataset.
 
-The project demonstrates practical skills in **data preparation, Power
-Query, DAX, KPI creation, data visualization, dashboard design, and
-business analysis using Power BI**.
+5. Use the dashboard filters to explore:
 
-------------------------------------------------------------------------
+```text
+Year
+Region
+Product Category
+Customer Segment
+```
 
-## 👨‍💻 Author
+6. Review the interactive charts and KPIs for sales and profitability insights.
+
+> **Dashboard PDF:** A PDF version of the Power BI dashboard is also included for quick viewing without opening Power BI.
+
+---
+
+## 📄 **Documentation**
+
+Detailed project documentation is available in:
+
+```text
+3_Documentation/Project_Documentation.pdf
+```
+
+The documentation covers the project objective, dataset, methodology, dashboard development, KPIs, analysis, and business insights.
+
+---
+
+## 🏢 **Internship Context**
+
+**Organization:** Syntecxhub
+
+**Internship Domain:** Data Analysis
+
+**Project:** Sales Performance Dashboard
+
+**Tool Used:** Microsoft Power BI
+
+**Project Objective:** Analyze sales performance and create an interactive business intelligence dashboard.
+
+---
+
+## 🏆 **Project Outcome**
+
+This project demonstrates the complete process of converting **raw FMCG transaction data into an interactive business intelligence dashboard**.
+
+The final dashboard enables users to quickly evaluate:
+
+- **Sales performance**
+- **Revenue**
+- **Profitability**
+- **Sales growth**
+- **Product performance**
+- **Regional performance**
+- **Customer contribution**
+- **Sales channel performance**
+
+It demonstrates practical skills in **Power BI, Power Query, DAX, data visualization, KPI development, and business storytelling**.
+
+---
+
+## 👨‍💻 **Author**
 
 **Ravindra Deo Kuldeep**
 
-Data Analytics Portfolio Project
+**Aspiring Data Analyst**
+
+GitHub: **@RavindraKuldeep**
+
+---
+
+## ⚠️ **Disclaimer**
+
+This project is created for **data analytics learning, internship, and portfolio demonstration purposes**.
+
+The analysis and insights are intended for educational and demonstration purposes only and should not be considered financial, investment, or business advice.
