@@ -3,18 +3,15 @@
        alt="FMCG Sales Performance Dashboard"
        width="100%">
 </p>
-
 <h1 align="center">📊 FMCG Sales Performance Dashboard</h1>
 
 <p align="center">
   <strong>Executive Sales Overview | 2023–2025</strong>
 </p>
-
 <p align="center">
   An interactive Power BI dashboard for analyzing FMCG sales, revenue, profitability,
   products, regions, customer types, and sales channels.
 </p>
-
 ---
 
 ## 📌 **Project Overview**
@@ -185,13 +182,11 @@ It includes:
 - **Sales by Region**
 - **Sales by Product Category**
 - **Top 10 Selling Products**
-
 <p align="center">
   <img src="4_Images/FMCG_Sales_Performance_Dashboard-2.png"
        alt="FMCG Sales Performance Dashboard - Executive Sales Overview"
        width="100%">
 </p>
-
 ---
 
 ### **2. Detailed Sales & Profitability Analysis**
@@ -219,13 +214,11 @@ Interactive filters allow users to analyze the dashboard by:
 - **Region**
 - **Product Category**
 - **Customer Segment**
-
 <p align="center">
   <img src="4_Images/FMCG_Sales_Performance_Dashboard-1.png"
        alt="FMCG Sales Performance Dashboard - Detailed Sales and Profitability Analysis"
        width="100%">
 </p>
-
 ---
 
 ## 🔍 **Dashboard Pages Explanation**
@@ -281,7 +274,6 @@ Based on the dashboard analysis:
 ---
 
 ## 📁 **Project Folder Structure**
-
 ```text
 Syntecxhub_FMCG_Sales_Performance_Dashboard/
 │
@@ -302,7 +294,6 @@ Syntecxhub_FMCG_Sales_Performance_Dashboard/
 │
 └── README.md
 ```
-
 ---
 
 ## ▶️ **How to Use the Project**
@@ -324,6 +315,14 @@ Syntecxhub_FMCG_Sales_Performance_Dashboard/
 ```text
 Year
 Region
+```
+```text
+Year
+Region
+Product Category
+Customer Segment
+```
+```text
 Product Category
 Customer Segment
 ```
@@ -393,4 +392,5 @@ GitHub: **@RavindraKuldeep**
 
 This project is created for **data analytics learning, internship, and portfolio demonstration purposes**.
 
+The analysis and insights are intended for educational and demonstration purposes only and should not be considered financial, investment, or business advice.
 The analysis and insights are intended for educational and demonstration purposes only and should not be considered financial, investment, or business advice.
