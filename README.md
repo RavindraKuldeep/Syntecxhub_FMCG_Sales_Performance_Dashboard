@@ -1,79 +1,54 @@
-📊 FMCG Sales Performance Dashboard
-
 <p align="center">
-  <img src="4_Images/FMCG_Sales_Performance_Cover.png" alt="FMCG Sales Performance Dashboard" width="900">
+  <img src="4_Images/FMCG_Sales_Performance_Cover.png"
+       alt="FMCG Sales Performance Dashboard"
+       width="100%">
 </p>
 
-📊 Dashboard Preview
+<h1 align="center">FMCG Sales Performance Dashboard</h1>
 
 <p align="center">
-  <img src="4_Images/FMCG_Sales_Performance_Dashboard-1.png" alt="FMCG Sales Performance Dashboard - Executive Sales Overview" width="850">
+  Interactive FMCG Sales & Profitability Analysis using Power BI
 </p>
 
-<p align="center">
-  <img src="4_Images/FMCG_Sales_Performance_Dashboard-2.png" alt="FMCG Sales Performance Dashboard - Detailed Sales and Profitability Analysis" width="850">
-</p>
-## 📌 Project Overview
+📌 Project Overview
 
-The FMCG Sales Performance Dashboard is an interactive Power BI
-project developed as part of the Syntecxhub Data Analysis
-Internship.
+This project analyzes FMCG sales data for the period 2023–2025 using Microsoft Power BI.
 
-The project analyzes FMCG sales data from 2023--2025 to understand
-sales trends, revenue, profitability, product performance, regional
-performance, customer types, and sales channels.
+The objective is to understand sales performance across different time periods, regions, product categories, customer types, sales channels, and products.
 
-The dashboard is designed to convert transactional sales data into clear
-and actionable business insights.
+The dashboard converts transactional FMCG sales data into clear and interactive business insights covering revenue, profit, orders, units sold, margins, growth, and product performance.
 
-🎯 Business Objectives
+📊 Dataset Summary
 
-Analyze monthly, quarterly, and yearly sales performance.
+Data Source: Kaggle – FMCG Sales & Profit Dataset
 
-Track revenue and profit.
+Analysis Period: 2023–2025
 
-Identify top-selling and high-profit products.
+Data Type: Transaction-level FMCG sales data
 
-Compare sales and profitability across regions.
+Dashboard Tool: Microsoft Power BI
 
-Compare performance across product categories.
+Total Revenue: $14.45M
 
-Analyze sales-channel performance.
+Total Profit: $3.31M
 
-Monitor important sales and profitability KPIs.
+Total Orders: 18.24K
 
-Build an interactive business dashboard using Power BI.
+Total Units Sold: 4M
 
-📂 Dataset
+Profit Margin: 22.90%
 
-Dataset: FMCG Sales & Profit Dataset (2023--2025)
+Sales Growth: 53.17%
 
-Source: Kaggle
+Main Dataset Fields
 
-Kaggle Source:
-https://www.kaggle.com/code/jek1wantaufik/fmcg-sales-profit-dataset-2023-2025/input
+The dataset contains fields related to:
 
-The dataset contains transactional FMCG sales information covering
-products, customers, regions, sales channels, discounts, costs, revenue,
-and profit.
+Order ID and Order Date
 
-Main Fields
+Year, Quarter, Month and Month Name
 
-Order ID
-
-Order Date
-
-Year
-
-Quarter
-
-Month
-
-Region
-
-Country
-
-City
+Region, Country and City
 
 Sales Person
 
@@ -85,9 +60,7 @@ Promotion Type
 
 Product Category
 
-Brand
-
-Product Name
+Brand and Product Name
 
 SKU
 
@@ -95,7 +68,7 @@ Units Sold
 
 Unit Price
 
-Discount %
+Discount
 
 Gross Sales
 
@@ -109,120 +82,248 @@ Net Revenue
 
 Profit
 
+Profit Margin
+
+🛠️ Tools & Technologies Used
+
+Power BI – Data cleaning, transformation, data modeling, DAX calculations, dashboard development and visualization
+
+Power Query – Data preparation and transformation within Power BI
+
+DAX – KPI and analytical measure creation
+
+This project was developed using Power BI only. Python and SQL were not used in the project workflow.
+
+🔄 Project Workflow
+
+1. Data Import
+
+The FMCG sales dataset was imported into Power BI from the CSV source file.
+
+Source dataset:
+
+1_Data/
+└── fmcg_sales_marketing_profitability_2023_2025.csv
+
+2. Data Cleaning & Transformation
+
+The dataset was prepared inside Power BI using Power Query.
+
+Key preparation activities included:
+
+Data type validation
+
+Date field handling
+
+Checking sales and profitability fields
+
+Preparing categorical fields for analysis
+
+Creating a clean structure for dashboard reporting
+
+3. Data Modeling & DAX
+
+Power BI was used to create analytical measures for sales, profitability, orders, units, margins, growth, and efficiency metrics.
+
+Key measures include:
+
+Total Revenue
+
+Total Profit
+
+Total Orders
+
+Total Units Sold
+
 Profit Margin %
 
-🧹 Data Preparation
+Sales Growth %
 
-The dataset was imported into Power BI and prepared using Power
-Query.
+Average Order Value
 
-The preparation process included:
+Average Profit per Order
 
-Reviewing missing values.
+Average Discount %
 
-Checking duplicate records.
+Average Profit Margin %
 
-Validating column data types.
+Revenue per Unit
 
-Preparing date fields for time-based analysis.
+Profit per Unit
 
-Reviewing sales, cost, revenue, and profit fields.
+4. Power BI Dashboard
 
-Creating the required calculated measures and KPIs in Power BI.
+The project contains two interactive Power BI dashboard pages.
 
-📊 Dashboard Pages
+Dashboard pages:
 
-Page 1 -- Executive Sales Overview
+Executive Sales Overview
 
-Provides a high-level view of overall business performance.
+Detailed Sales & Profitability Analysis
 
-KPIs: - Total Revenue - Total Profit - Total Orders - Total Units
-Sold - Profit Margin % - Sales Growth %
+🎯 Key Business Objectives
 
-Visuals: - Monthly Sales Trend - Sales by Customer Type - Sales by
-Sales Channel - Sales by Region - Sales by Product Category - Top 10
-Selling Products
+Analyze monthly, quarterly and yearly sales performance
 
-Slicers: - Year - Quarter - Month
+Track revenue and profit trends
 
-Page 2 -- Detailed Sales & Profitability Analysis
+Identify top-selling products
 
-Provides a deeper analysis of profitability and operational performance.
+Identify high-profit products
 
-KPIs: - Average Order Value - Average Profit per Order - Average
-Discount % - Average Profit Margin - Revenue per Unit - Profit per Unit
+Compare regional sales and profitability
 
-Visuals: - Profit by Product Category - Sales by Product Category -
-Revenue by Sales Channel - Profit by Region - Regional Performance - Top
-10 Products by Profit
+Compare product categories
 
-Slicers: - Year - Region - Product Category - Customer Segment
+Analyze customer types
 
-🔍 Key Analysis Areas
+Evaluate sales channels
 
-Sales Trend Analysis
+Understand sales growth and profitability
 
-Monthly, quarterly, and yearly sales performance is analyzed to
-understand business growth and fluctuations.
+Monitor discount and unit-level performance
 
-Product Analysis
+📈 Key Metrics Used
 
-Product categories and individual products are compared based on sales
-and profitability.
+Executive Overview KPIs
 
-Regional Analysis
+Total Revenue: $14.45M
 
-Sales and profit are compared across different geographical regions.
+Total Profit: $3.31M
 
-Sales Channel Analysis
+Total Orders: 18.24K
 
-Revenue contribution is compared across available sales channels.
+Total Units Sold: 4M
 
-Profitability Analysis
+Profit Margin: 22.90%
 
-Profit, profit margin, discount, revenue per unit, and profit per order
-are used to understand business profitability.
+Sales Growth: 53.17%
 
-💡 Business Insights
+Detailed Analysis KPIs
 
-The dashboard helps business users:
+Average Order Value: $792.21
 
-Identify high-performing products and categories.
+Average Profit per Order: $181.41
 
-Understand which regions contribute strongly to sales and profit.
+Average Discount: 12.94%
 
-Compare different sales channels.
+Average Profit Margin: 19.87%
 
-Monitor sales growth over time.
+Revenue per Unit: $3.72
 
-Evaluate profitability beyond revenue.
+Profit per Unit: $0.85
 
-Analyze the impact of discounts and costs on profit.
+🖥️ Dashboard Screenshots
 
-Make data-driven sales and business decisions.
+1. Executive Sales Overview
 
-🛠️ Tools & Technologies
+<p align="center">
+  <img src="4_Images/FMCG_Sales_Performance_Dashboard-1.png"
+       alt="FMCG Sales Performance Dashboard - Executive Sales Overview"
+       width="100%">
+</p>
 
-Microsoft Power BI
+The Executive Sales Overview provides a high-level view of business performance through:
 
-Power Query
+Monthly Sales Trend
 
-DAX
+Sales by Customer Type
 
-CSV Dataset
+Sales by Sales Channel
 
-GitHub
+Sales by Region
 
-Kaggle
+Sales by Product Category
 
-This project was developed using Power BI only for analysis and
-dashboard development. Python and SQL were not used in this project.
+Top 10 Selling Products
 
-📁 Project Structure
+2. Detailed Sales & Profitability Analysis
+
+<p align="center">
+  <img src="4_Images/FMCG_Sales_Performance_Dashboard-2.png"
+       alt="FMCG Sales Performance Dashboard - Detailed Sales and Profitability Analysis"
+       width="100%">
+</p>
+
+The Detailed Analysis page focuses on profitability and operational performance through:
+
+Profit by Product Category
+
+Sales by Product Category
+
+Revenue by Sales Channel
+
+Profit by Region
+
+Regional Performance
+
+Top 10 Products by Profit
+
+It also provides interactive filters for:
+
+Year
+
+Region
+
+Product Category
+
+Customer Segment
+
+📄 Dashboard Pages Explanation
+
+Executive Sales Overview
+
+This page is designed for quick management-level monitoring of FMCG sales performance.
+
+It highlights overall KPIs and provides comparisons across:
+
+Time
+
+Customer Type
+
+Sales Channel
+
+Region
+
+Product Category
+
+Top-selling Products
+
+Detailed Sales & Profitability Analysis
+
+This page provides a deeper analysis of revenue and profitability.
+
+It helps evaluate:
+
+Which product categories generate the highest profit
+
+Which regions contribute the most profit
+
+How revenue is distributed across sales channels
+
+Which products generate the highest profit
+
+Regional sales and profitability performance
+
+🔍 Key Insights
+
+Total revenue reached $14.45M with total profit of $3.31M, indicating strong overall sales performance.
+
+Sales growth was 53.17%, highlighting substantial growth across the analyzed period.
+
+B2C sales represented approximately 76% of sales in the customer-type analysis, while B2B contributed approximately 24%.
+
+Wholesale was the largest sales channel, followed by Distributor, Modern Trade and Online.
+
+Beverages generated the highest sales among the product categories, followed by Personal Care.
+
+Europe recorded the highest regional sales and profit contribution among the regions shown in the dashboard.
+
+Top-selling and top-profit products were different analytical views, helping distinguish sales volume leaders from profitability leaders.
+
+📁 Folder Structure
 
 Syntecxhub_FMCG_Sales_Performance_Dashboard/
-│
-├── README.md
 │
 ├── 1_Data/
 │   └── fmcg_sales_marketing_profitability_2023_2025.csv
@@ -234,32 +335,79 @@ Syntecxhub_FMCG_Sales_Performance_Dashboard/
 ├── 3_Documentation/
 │   └── Project_Documentation.pdf
 │
-└── 4_Images/
-    ├── FMCG_Sales_Performance_Dashboard-1.png
-    └── FMCG_Sales_Performance_Dashboard-2.png
+├── 4_Images/
+│   ├── FMCG_Sales_Performance_Cover.png
+│   ├── FMCG_Sales_Performance_Dashboard-1.png
+│   └── FMCG_Sales_Performance_Dashboard-2.png
+│
+└── README.md
 
-🎓 Internship Information
+▶️ How to Use This Project
 
-Organization: Syntecxhub
-Internship: Data Analysis Internship
-Project: Sales Performance Dashboard
-Project Number: Project 1
+Download or clone this repository.
 
-This project follows the internship requirement to analyze a sales
-dataset and create an interactive dashboard using Power BI.
+Open the Power BI file:
 
-📌 Conclusion
+2_PowerBI/FMCG_Sales_Performance_Dashboard.pbix
 
-The FMCG Sales Performance Dashboard provides an interactive view of
-sales and profitability across time, products, regions, customer types,
-and sales channels.
+If Power BI asks for the source file location, update the CSV path to:
 
-The project demonstrates practical skills in data preparation, Power
-Query, DAX, KPI creation, data visualization, dashboard design, and
-business analysis using Power BI.
+1_Data/fmcg_sales_marketing_profitability_2023_2025.csv
+
+Use the dashboard filters to explore sales performance by year, region, product category, customer segment and other available dimensions.
+
+The PDF version is available for quick dashboard preview:
+
+2_PowerBI/FMCG_Sales_Performance_Dashboard.pdf
+
+🎓 Internship Context
+
+This project was developed as part of the Syntecxhub Data Analysis Internship.
+
+The project follows the internship requirement for a Sales Performance Dashboard, including:
+
+Sales trend analysis
+
+Product performance analysis
+
+Region-wise comparison
+
+Category-wise comparison
+
+KPI creation
+
+Interactive Power BI dashboard development
+
+📌 Project Outcome
+
+This project demonstrates the ability to transform FMCG transactional sales data into an interactive business intelligence dashboard using Power BI.
+
+The final dashboard provides a consolidated view of:
+
+Sales performance
+
+Revenue
+
+Profitability
+
+Growth
+
+Product performance
+
+Regional performance
+
+Customer types
+
+Sales channels
+
+It can be used as a portfolio project to demonstrate practical Power BI, data visualization, business analysis, and dashboard storytelling skills.
 
 👨‍💻 Author
 
 Ravindra Deo Kuldeep
+Aspiring Data Analyst
+GitHub: @RavindraKuldeep
 
-Data Analytics Portfolio Project
+⚠️ Disclaimer
+
+This project is created for data analytics learning, internship, and portfolio demonstration purposes only. The analysis and dashboard are intended to demonstrate business intelligence and visualization skills.
